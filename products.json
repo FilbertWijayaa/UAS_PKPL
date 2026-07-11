@@ -1,0 +1,15 @@
+[
+  { "id": "BRG001", "nama": "Gula Pasir 1kg", "harga": 18500 },
+  { "id": "BRG002", "nama": "Minyak Goreng 1L", "harga": 18000 },
+  { "id": "BRG003", "nama": "Beras Cap 888 5kg", "harga": 80000 },
+  { "id": "BRG004", "nama": "Teh Pucuk 1ctn", "harga": 69000 },
+  { "id": "BRG005", "nama": "Indomie Kari Ayam 1ctn", "harga": 115000 },
+  { "id": "BRG006", "nama": "Intermie Goreng 1ctn", "harga": 55000 },
+  { "id": "BRG007", "nama": "Roti Unibis Gula 1bks", "harga": 6500 },
+  { "id": "BRG008", "nama": "Beras Cap Melon 30kg", "harga": 465000 },
+  { "id": "BRG009", "nama": "Roti Roma Kelapa 1bks", "harga": 8500 },
+  { "id": "BRG010", "nama": "Susu Royal 1klg", "harga": 14000 },
+  { "id": "BRG011", "nama": "Supermie 1ctn", "harga": 57000 },
+  { "id": "BRG012", "nama": "Astor 1box", "harga": 17500 },
+  { "id": "BRG013", "nama": "Tepung Beras 1bks", "harga": 7500 }
+]

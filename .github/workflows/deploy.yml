@@ -1,0 +1,33 @@
+validasi-data:
+    name: Validasi products.json
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout kode
+        uses: actions/checkout@v4
+
+      - name: Cek products.json valid dan tidak ada ID duplikat
+        run: |
+          node -e "
+            const fs = require('fs');
+            const data = JSON.parse(fs.readFileSync('products.json', 'utf8'));
+            const ids = data.map(p => p.id);
+            const duplikat = ids.filter((id, i) => ids.indexOf(id) !== i);
+            if (duplikat.length > 0) throw new Error('Ditemukan ID duplikat: ' + duplikat.join(', '));
+            console.log('products.json valid. Total barang:', data.length);
+          "
+deploy:
+    name: Deploy ke GitHub Pages
+    needs: validasi-data
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout kode
+        uses: actions/checkout@v4
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy ke GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

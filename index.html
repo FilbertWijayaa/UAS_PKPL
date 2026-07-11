@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Kasir - Toko Akhuak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Aplikasi Kasir Toko Akhuak</h1>
+    </header>
+
+    <div class="container">
+        <main class="katalog-section">
+            <div class="search-box">
+                <input type="text" id="inputPencarian" placeholder="Cari nama barang di sini... (Quick Price Lookup)">
+            </div>
+            
+            <h2>Katalog Produk</h2>
+            <div id="kontainerKatalog" class="katalog-grid">
+                </div>
+        </main>
+
+        <aside class="keranjang-section">
+            <h2>Keranjang Belanja</h2>
+            <div class="tabel-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama</th>
+                            <th>Harga</th>
+                            <th>Qty</th>
+                            <th>Subtotal</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabelKeranjang">
+                        </tbody>
+                </table>
+            </div>
+            <div class="total-box">
+                <h3>Total: <span id="elemenTotalHarga">Rp 0</span></h3>
+                <button id="btnSelesaiTransaksi" class="btn-konfirmasi">Selesai Transaksi</button>
+            </div>
+        </aside>
+    </div>
+
+    <section class="admin-section">
+        <h2>Manajemen Data Barang</h2>
+        <form id="formProduk" class="admin-form">
+            <input type="hidden" id="adminIndex">
+            <input type="text" id="adminId" placeholder="ID Barang (Contoh: BRG006)" required>
+            <input type="text" id="adminNama" placeholder="Nama Barang" required>
+            <input type="number" id="adminHarga" placeholder="Harga Satuan" required>
+            <div class="form-buttons">
+                <button type="submit" id="btnSimpanProduk" class="btn-tambah">Tambah Barang</button>
+                <button type="button" id="btnBatalEdit" class="btn-batal" style="display: none;">Batal</button>
+            </div>
+        </form>
+
+        <div class="tabel-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Barang</th>
+                        <th>Nama Barang</th>
+                        <th>Harga</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelAdminProduk">
+                    </tbody>
+            </table>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
